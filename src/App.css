@@ -1,0 +1,78 @@
+/* Page background */
+body {
+  background-color: #1e3a8a; /* blue */
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+  width: 380px;
+  margin: 60px auto;
+  padding: 25px;
+  background-color: #2563eb;
+  border-radius: 10px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Form layout - vertical */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs and select */
+.form input,
+.form select {
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+button {
+  padding: 10px;
+  background-color: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Table title */
+.table-title {
+  margin-top: 25px;
+  text-align: center;
+  color: white;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #1e40af;
+  color: white;
+}
